@@ -1,1 +1,2 @@
-NGFramer.PHP.DbServices is part of NGFramer. Visit our [website](https://opensource.neupgroup.com/ngframer) and join us on [GitHub](https://github.com/ngframer) and [Twitter](https://github.com/ngframer). Thank you for your support!
+NGFramer.PHP.DbServices is part of NGFramer.  
+Visit our [website](https://opensource.neupgroup.com/ngframer) and join us on [GitHub](https://github.com/ngframer) and [Twitter](https://github.com/ngframer). Thank you for your support!
