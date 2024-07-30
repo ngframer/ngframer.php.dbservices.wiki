@@ -1,5 +1,4 @@
-Error Code Category Table.  
-Use this table to identify the error/exception cause. This provides a broad reasons for the error/exception thrown by the package.  
+Error Code Category Table. Use this table to identify the error/exception cause. This provides a broad reasons for the error/exception thrown by the package.  
 
 
 ***
@@ -31,3 +30,5 @@ Use this table to identify the error/exception cause. This provides a broad reas
 | Memory Management Errors              | 4034000 - 4034999 | Errors related to memory management issues.                                      |
 | Handle Limit Exceeded Errors          | 4035000 - 4035999 | Errors related to exceeding the limit on the number of handles.                  |
 | Data Too Long Errors                  | 4025000 - 4025999 | Errors related to exceeding the maximum allowed length of data.                  |
+
+As for now, this is not stable and might change later in future. Once we reach stability, we shall remove the end message. Thank you for your understanding.
